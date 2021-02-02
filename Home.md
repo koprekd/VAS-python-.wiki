@@ -1,0 +1,1 @@
+Konzolna aplikacija u Pythonu u kojoj dva agenta kartaju igru "Crni Petar"
